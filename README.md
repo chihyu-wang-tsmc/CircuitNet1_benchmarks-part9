@@ -51,6 +51,8 @@ CircuitNet 1.0 是 IEEE TCAD 2023 論文 [CircuitNet: An Open-Source Dataset for
 
 共約 260.4 GB：IR drop 特徵（約 31.2 GB，其中 power_t 約 22.9 GB）、graph 的 instance 擺放（約 14.2 GB）、時序特徵（約 42.8 GB）、place／route 後的 DEF（約 170.1 GB）、utilization-based 壅塞圖（約 1.75 GB）、DRC_seperated（約 272 MB）。都列在 `MANIFEST.tsv`。
 
+其中 place 後的 DEF（21 包，約 53.1 GB）另外放在 [CircuitNet1_placeDEF-part1](https://github.com/chihyu-wang-tsmc/CircuitNet1_placeDEF-part1)～[part105](https://github.com/chihyu-wang-tsmc/CircuitNet1_placeDEF-part105)，還原方式見那邊的 README；route 後的 DEF（約 117.1 GB）仍沒有收錄。
+
 ## 各 repo 內容
 
 | Repo | 內容 | 大小 |
