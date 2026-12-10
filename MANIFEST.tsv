@@ -18,8 +18,8 @@ CircuitNet-N28/routability_features/RUDY/RUDY.tar.gz	2734117212	eba7c86fa34627de
 CircuitNet-N28/routability_features/RUDY/RUDY_pin.tar.gz	1763441109	6f8791835fa4aed6c958ea156f8b8e0932355cd8567e9bf8f17b37a22898b25e	size+gzip-verified	part9:00-05 part10:06-15 part11:16-25 part12:26-34	1oRrJ9f9OOitzwlUKHYJh1Gt_KxqUaarK
 CircuitNet-N28/routability_features/RUDY/RUDY_long.tar.gz	2734068851	4c1c0eaf0382cb90f2a8e6892e135e5bdf322ec3bcfc0db25e725c023b3f5055	size+gzip-verified	part12:00-00 part13:01-10 part14:11-20 part15:21-30 part16:31-40 part17:41-50 part18:51-53	19kcdrt3TOyVgrkuSUBNLCPkXdj5n7mpW
 CircuitNet-N28/routability_features/RUDY/RUDY_pin_long.tar.gz	1764038554	a19f7eb2496809091130325e1696c613e2d8380096c8cee8f370eb30f6832ae9	size+gzip-verified	part18:00-06 part19:07-16 part20:17-26 part21:27-34	1bSrPjnDH2hvK7UjylNm1LXgpZtn9fbkW
-CircuitNet-N28/routability_features/DRC/DRC_seperated.tar.gz	272240480	-	not-downloaded	-	1GRO-FWjd1KkebinEFrWxL0G0greOUgSd
-CircuitNet-N28/routability_features/congestion/congestion_global_routing/utilization_based.tar.gz	781019752	-	not-downloaded	-	1KAxaFURmyZ3RNqr-0859M0TDcqB98FQv
+CircuitNet-N28/routability_features/DRC/DRC_seperated.tar.gz	272240480	4c4a49265e85f5408bfa61b4d60f212fec2a76d6745914ad9d5de83d39d011ee	size+gzip-verified	part24:00-05	1GRO-FWjd1KkebinEFrWxL0G0greOUgSd
+CircuitNet-N28/routability_features/congestion/congestion_global_routing/utilization_based.tar.gz	781019752	3055dd33f31f9895d7145b518ad50aa0577f32e915b12d0dc6e938b081f481b2	size+gzip-verified	part22:00-07 part23:08-15	1KAxaFURmyZ3RNqr-0859M0TDcqB98FQv
 CircuitNet-N28/routability_features/congestion/congestion_early_global_routing/utilization_based.tar.gz	968908479	-	not-downloaded	-	1hi4qIuPrwzjh1z0k50TjT5ymKyykAMeJ
 CircuitNet-N28/IR_drop_features/IR_drop.tar.gz	1261489584	-	not-downloaded	-	176QU64xifJC7XZpguFjMpj59Ug8d1MyL
 CircuitNet-N28/IR_drop_features/power_i.tar.gz	1728315662	-	not-downloaded	-	1Sh6FSCcfw3CKzylvw7p4CT-EUSgbVtWr
